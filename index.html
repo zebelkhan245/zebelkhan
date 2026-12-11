@@ -73,6 +73,9 @@
     .download-card small { color: var(--muted); font-weight: 500; font-size: .76rem; }
     .download-card.featured { color: #062312; border-color: transparent; background: linear-gradient(120deg, #00f17d, #09c98c); box-shadow: 0 0 22px rgba(0,241,125,.24); }
     .download-card.featured small { color: #16472d; }
+    a.download-card { transition: transform .2s, box-shadow .2s, border-color .2s; }
+    a.download-card:hover { transform: translateY(-2px); border-color: var(--mint); box-shadow: 0 0 20px rgba(24,239,131,.16); }
+    a.download-card:focus-visible { outline: 2px solid var(--mint); outline-offset: 3px; }
     .section-stack { display: grid; gap: 12px; }
     .section-link { display: flex; justify-content: space-between; align-items: center; gap: 14px; padding: 17px 19px; border-radius: 19px; border: 1px solid rgba(78,179,199,.45); background: rgba(11,47,51,.76); color: #dffaff; font-weight: 700; }
     .section-link:nth-child(2) { border-color: rgba(224,199,66,.48); background: rgba(49,47,12,.59); color: #fff5c2; }
@@ -118,13 +121,14 @@
 
   <main class="wrap">
     <section class="panel" aria-labelledby="downloads-title">
-      <h2 id="downloads-title">📥 لینک دانلود برنامه‌های مورد نیاز</h2>
+      <h2 id="downloads-title">📥 دانلود برنامه‌های OpenConnect</h2>
       <div class="download-grid">
-        <div class="download-card featured"><strong>Android 🤖</strong><small>لینک دانلود به‌زودی</small></div>
-        <div class="download-card"><strong>اندروید ویژه ⭐</strong><small>لینک دانلود به‌زودی</small></div>
-        <div class="download-card"><strong>Windows 💻</strong><small>لینک دانلود به‌زودی</small></div>
-        <div class="download-card"><strong>iOS 🍏</strong><small>لینک دانلود به‌زودی</small></div>
+        <a class="download-card featured" href="https://play.google.com/store/apps/details?id=xyz.opcx.mph" target="_blank" rel="noopener noreferrer"><strong>Android (نسخهٔ ۲) 🤖</strong><small>OpenConnect X · Google Play</small></a>
+        <a class="download-card" href="https://play.google.com/store/apps/details?id=com.github.digitalsoftwaresolutions.openconnect" target="_blank" rel="noopener noreferrer"><strong>اندروید ویژه ⭐</strong><small>OpenConnect · Google Play</small></a>
+        <a class="download-card" href="https://gitlab.com/openconnect/openconnect-gui/-/releases" target="_blank" rel="noopener noreferrer"><strong>Windows 💻</strong><small>صفحهٔ نسخه‌ها و نصب‌کننده‌ها</small></a>
+        <a class="download-card" href="https://apps.apple.com/us/app/cisco-secure-client/id1135064690" target="_blank" rel="noopener noreferrer"><strong>iOS 🍏</strong><small>Cisco Secure Client · App Store</small></a>
       </div>
+      <p class="note">این برنامه‌ها فقط کلاینت اتصال هستند و سرور یا اطلاعات ورود همراهشان نیست. Cisco Secure Client به سرور سازگار Cisco نیاز دارد.</p>
     </section>
 
     <section class="panel" aria-labelledby="quick-title">
